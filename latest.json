@@ -1,0 +1,69 @@
+{
+  "version": "2.59",
+  "date": "2026-12-23",
+  "zip": "https://github.com/blazinginferno999-sudo/esoteric/raw/main/downloads/Esoteric-v2.59.zip",
+  "sha256": "3467efdef7ac92e73dce923f05fa8f786e1c84f540aaddbf25653adbc51fdf42",
+  "size": 379940,
+  "history": [
+    {
+      "v": "2.59",
+      "date": "2026-12-23",
+      "note": "Esoteric can now update itself: Menu, Updates has a new Esoteric row. Check now looks for a newer release on GitHub, and Update downloads it, checks it, saves a backup, replaces only the program files (never your chats, models or settings) and restarts."
+    },
+    {
+      "v": "2.58",
+      "date": "2026-12-23",
+      "note": "The app icon file is now named esoteric.ico (it was pyre.ico). Shortcut setup uses it directly."
+    },
+    {
+      "v": "2.57",
+      "date": "2026-12-23",
+      "note": "New Statistics window in the menu: hours a model was loaded, power used, tasks finished and tokens in the past 24 hours, average speed per model, a 14-day table, and a list of past runs. Recording starts with this version."
+    },
+    {
+      "v": "2.56",
+      "date": "2026-12-23",
+      "note": "Chat: the first upward flick while the AI is thinking now lets go of the bottom immediately, so the page no longer snaps you back down in the middle of a swipe."
+    },
+    {
+      "v": "2.55",
+      "date": "2026-12-23",
+      "note": "Chat: scrolling while the AI is thinking is smooth again, and opening the Thinking bubble no longer flashes (PC and phone). The page no longer rewrites the scroll position or the parts around the bubble on every update."
+    },
+    {
+      "v": "2.54",
+      "date": "2026-12-23",
+      "note": "Drag to reorder: click and drag your chat model cards, image models, video models and upscalers into the order you want. The order is saved on the PC and the phone page uses it too."
+    },
+    {
+      "v": "2.53",
+      "date": "2026-12-23",
+      "note": "Phone page: Video model and Upscaler cards next to Image model, so you can switch which video model and which upscaler you use from your phone."
+    },
+    {
+      "v": "2.52",
+      "date": "2026-12-22",
+      "note": "MoE tune now also checks whether the conversation memory should sit on the graphics card (often the biggest speed-up at large context), steps through how many expert layers to keep in system RAM, and avoids settings that fill video memory to the brim."
+    },
+    {
+      "v": "2.51",
+      "date": "2026-12-22",
+      "note": "MoE tune: in a Mixture-of-Experts model's settings (Auto-tune section), a new button tries different numbers of expert layers in system RAM and expert cache sizes, measures real speed, and saves the fastest as a \"MoE fastest\" preset without changing your current settings."
+    },
+    {
+      "v": "2.50",
+      "date": "2026-12-22",
+      "note": "Model settings: new MoE tuning controls for models like Qwen4 35B-A3B. Keep only some layers of experts in system RAM (instead of all or nothing) and set an expert cache on the graphics card. Checks that your llama.cpp understands them."
+    },
+    {
+      "v": "2.49",
+      "date": "2026-12-18",
+      "note": "Video models can take extra inputs: a start/reference picture and a control video (Wan VACE, TI2V). Models that take them are labelled. Added Wan 2.1 VACE 1.3B to the recommended list."
+    },
+    {
+      "v": "2.48",
+      "date": "2026-12-18",
+      "note": "Video models tab: download Wan video models, write a prompt, make short videos, play and delete them. Same layout as Image models."
+    }
+  ]
+}
