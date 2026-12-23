@@ -1,10 +1,15 @@
 {
-  "version": "2.59",
+  "version": "2.60",
   "date": "2026-12-23",
-  "zip": "https://github.com/blazinginferno999-sudo/esoteric/raw/main/downloads/Esoteric-v2.59.zip",
-  "sha256": "3467efdef7ac92e73dce923f05fa8f786e1c84f540aaddbf25653adbc51fdf42",
-  "size": 379940,
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v2.60.zip",
+  "sha256": "3616ab59b5ac18babc60120492782b19d9ea07f00a8e498e3546d3f7ab5d8f2e",
+  "size": 379969,
   "history": [
+    {
+      "v": "2.60",
+      "date": "2026-12-23",
+      "note": "The built-in updater now looks for new versions at the project's new GitHub address (B1FL/esoteric)."
+    },
     {
       "v": "2.59",
       "date": "2026-12-23",
@@ -59,11 +64,6 @@
       "v": "2.49",
       "date": "2026-12-18",
       "note": "Video models can take extra inputs: a start/reference picture and a control video (Wan VACE, TI2V). Models that take them are labelled. Added Wan 2.1 VACE 1.3B to the recommended list."
-    },
-    {
-      "v": "2.48",
-      "date": "2026-12-18",
-      "note": "Video models tab: download Wan video models, write a prompt, make short videos, play and delete them. Same layout as Image models."
     }
   ]
 }
