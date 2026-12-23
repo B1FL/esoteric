@@ -1,3 +1,73 @@
-# Esoteric downloads
+<div align="center">
 
-Release files for Esoteric. `latest.json` tells the app which version is newest; the zip files are in `downloads/`.
+# Esoteric
+
+**Run AI models on your own PC. Chat, draw pictures, make video. Private by default.**
+
+Windows 10 / 11 &nbsp;·&nbsp; Powered by llama.cpp &nbsp;·&nbsp; No account, no cloud, no subscription
+
+</div>
+
+---
+
+## What it is
+
+Esoteric is a small desktop app that makes running local AI easy. It finds your graphics card, installs the AI engine for you, helps you pick a model that fits your PC, and gives you a clean chat window. Everything runs on your own machine.
+
+## Get it
+
+1. Download the newest zip from [`downloads/`](downloads/).
+2. Unzip it anywhere you like (a drive with plenty of free space is best, because models are large).
+3. Double-click **Start Esoteric.bat**.
+
+The first launch checks your PC, installs Node.js if you don't have it (Windows asks permission), installs the AI engine, and walks you through picking a first model. After that an **Esoteric** shortcut appears in the folder. Pin it to your taskbar if you like.
+
+To remove it, delete the folder. Nothing else on your PC is changed.
+
+## What you can do
+
+| | |
+|---|---|
+| **Chat** | Talk to local models with thinking, tools and long chats. Works from your phone too over home Wi-Fi. |
+| **Find models** | Search Hugging Face and download models with pause, resume and a disk-space check. |
+| **Auto-tune** | Tests your PC and saves speed presets (fastest, balanced, huge context). A separate tuner finds the best settings for Mixture-of-Experts models. |
+| **Images and video** | Draw pictures and make short videos with local models, and upscale them. |
+| **Your files** | Share folders of PDFs, Word, Excel and notes. The AI searches and cites them. Nothing leaves your PC. |
+| **Agents and tools** | Saved jobs for the AI, web search, memory and more. Works with OpenCode for coding. |
+| **Statistics** | Hours run, power used, tasks done and average speed per model. |
+| **Backups** | Save, restore and roll back your whole setup. |
+| **Privacy (Tor)** | Optionally send web search and page reading through Tor. |
+
+## Staying up to date
+
+Open **Menu → Updates**. The **Esoteric** row compares your version with the newest release listed in [`latest.json`](latest.json).
+
+When you press **Update**, Esoteric:
+
+1. downloads the new zip,
+2. checks it against its SHA-256 checksum,
+3. tests that the new files start,
+4. saves a backup of your current setup,
+5. replaces the program files only, then restarts.
+
+Your chats, models, settings and pictures are never touched. Nothing updates by itself, and you can switch the automatic check off in the same window. Checking only asks GitHub for one small file, and no information about you or your PC is sent.
+
+## What's in this repository
+
+This repository is the download shelf the updater reads. It doesn't hold the app's source code.
+
+```
+latest.json                  newest version, zip address, checksum, change notes
+downloads/Esoteric-vX.Y.zip  the program files for each release
+README.md                    this page
+```
+
+## Needs
+
+- Windows 10 or 11
+- An internet connection for the first setup (everything runs offline afterwards)
+- A graphics card with enough memory for the model you pick. Esoteric tells you what fits.
+
+---
+
+<div align="center"><sub>Esoteric keeps your AI on your machine.</sub></div>
