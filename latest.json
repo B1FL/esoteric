@@ -1,10 +1,35 @@
 {
-  "version": "2.60",
+  "version": "2.65",
   "date": "2026-12-23",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v2.60.zip",
-  "sha256": "3616ab59b5ac18babc60120492782b19d9ea07f00a8e498e3546d3f7ab5d8f2e",
-  "size": 379969,
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v2.65.zip",
+  "sha256": "189351e161edee46931c875e42f5e7d25eb8299493c4abe9d46efd2671910f78",
+  "size": 394519,
   "history": [
+    {
+      "v": "2.65",
+      "date": "2026-12-23",
+      "note": "Tor now covers more of Esoteric. With Tor on, the browser tool opens sites through Tor, and Esoteric's own lookups (model search, update checks) and downloads go through Tor too, and never fall back to a direct connection. Two new switches in Privacy (Tor): browser tool, and big downloads (slow). Installing Tor itself and local addresses stay direct."
+    },
+    {
+      "v": "2.64",
+      "date": "2026-12-23",
+      "note": "New: Always-on agent (Menu → Tools → Always-on agent). Give the AI a goal and it works on it by itself in cycles for hours or days: it looks, acts, saves its own notes, then sleeps. Each cycle starts small (goal, its notes, a short log), so the context never fills up. You choose which tools it may use without asking, set sleep and step limits, send it messages, edit its notes, and pause or stop it any time. It never gets real-money or password powers, and it pauses itself if four cycles in a row go wrong."
+    },
+    {
+      "v": "2.63",
+      "date": "2026-12-23",
+      "note": "Chat: you can now type while the AI is working. Press Enter (or Add note) and your note waits above the message box. The AI reads it at its next step. Read now stops what it is writing, keeps it, and lets it carry on with your note. The Stop button still stops everything, and Enter on an empty box still stops too."
+    },
+    {
+      "v": "2.62",
+      "date": "2026-12-23",
+      "note": "Chat: the two ask-free switches in the + menu are now one: Use all active tools without asking. Switch on the tools you want for the chat, turn it on, and they run without asking. Tools you switch on later join in. Changing a file on your PC still always asks."
+    },
+    {
+      "v": "2.61",
+      "date": "2026-12-23",
+      "note": "Tools: the Browser tool has a new switch, Let the AI see screenshots. It is off by default because text-only models can not read images. Turn it on if you load a vision model."
+    },
     {
       "v": "2.60",
       "date": "2026-12-23",
@@ -39,31 +64,6 @@
       "v": "2.54",
       "date": "2026-12-23",
       "note": "Drag to reorder: click and drag your chat model cards, image models, video models and upscalers into the order you want. The order is saved on the PC and the phone page uses it too."
-    },
-    {
-      "v": "2.53",
-      "date": "2026-12-23",
-      "note": "Phone page: Video model and Upscaler cards next to Image model, so you can switch which video model and which upscaler you use from your phone."
-    },
-    {
-      "v": "2.52",
-      "date": "2026-12-22",
-      "note": "MoE tune now also checks whether the conversation memory should sit on the graphics card (often the biggest speed-up at large context), steps through how many expert layers to keep in system RAM, and avoids settings that fill video memory to the brim."
-    },
-    {
-      "v": "2.51",
-      "date": "2026-12-22",
-      "note": "MoE tune: in a Mixture-of-Experts model's settings (Auto-tune section), a new button tries different numbers of expert layers in system RAM and expert cache sizes, measures real speed, and saves the fastest as a \"MoE fastest\" preset without changing your current settings."
-    },
-    {
-      "v": "2.50",
-      "date": "2026-12-22",
-      "note": "Model settings: new MoE tuning controls for models like Qwen4 35B-A3B. Keep only some layers of experts in system RAM (instead of all or nothing) and set an expert cache on the graphics card. Checks that your llama.cpp understands them."
-    },
-    {
-      "v": "2.49",
-      "date": "2026-12-18",
-      "note": "Video models can take extra inputs: a start/reference picture and a control video (Wan VACE, TI2V). Models that take them are labelled. Added Wan 2.1 VACE 1.3B to the recommended list."
     }
   ]
 }
