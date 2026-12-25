@@ -1,69 +1,69 @@
 {
-  "version": "2.65",
-  "date": "2026-12-23",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v2.65.zip",
-  "sha256": "189351e161edee46931c875e42f5e7d25eb8299493c4abe9d46efd2671910f78",
-  "size": 394519,
+  "version": "2.86",
+  "date": "2026-12-25",
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v2.86.zip",
+  "sha256": "6011fbb0e3bfb8a53f301468c531559203e1e2aa4548c2ae07341bbe031f5d71",
+  "size": 440924,
   "history": [
     {
-      "v": "2.65",
-      "date": "2026-12-23",
-      "note": "Tor now covers more of Esoteric. With Tor on, the browser tool opens sites through Tor, and Esoteric's own lookups (model search, update checks) and downloads go through Tor too, and never fall back to a direct connection. Two new switches in Privacy (Tor): browser tool, and big downloads (slow). Installing Tor itself and local addresses stay direct."
+      "v": "2.86",
+      "date": "2026-12-25",
+      "note": "Dictation: fixed the listening model getting stuck repeating a word (\"does does does…\"). Repeated runs are cut down, impossible answers are dropped, and a phrase falls back to the last good live text."
     },
     {
-      "v": "2.64",
-      "date": "2026-12-23",
-      "note": "New: Always-on agent (Menu → Tools → Always-on agent). Give the AI a goal and it works on it by itself in cycles for hours or days: it looks, acts, saves its own notes, then sleeps. Each cycle starts small (goal, its notes, a short log), so the context never fills up. You choose which tools it may use without asking, set sleep and step limits, send it messages, edit its notes, and pause or stop it any time. It never gets real-money or password powers, and it pauses itself if four cycles in a row go wrong."
+      "v": "2.85",
+      "date": "2026-12-25",
+      "note": "Dictation is faster: it checks for new words about three times a second, runs three listening jobs at once at normal priority so a new phrase never waits behind an older one, and finishes a phrase after a shorter pause."
     },
     {
-      "v": "2.63",
-      "date": "2026-12-23",
-      "note": "Chat: you can now type while the AI is working. Press Enter (or Add note) and your note waits above the message box. The AI reads it at its next step. Read now stops what it is writing, keeps it, and lets it carry on with your note. The Stop button still stops everything, and Enter on an empty box still stops too."
+      "v": "2.84",
+      "date": "2026-12-25",
+      "note": "Dictation (mic button in chat) now shows your words live as you speak, a phrase at a time, instead of only after you stop. Typing yourself while it listens is kept."
     },
     {
-      "v": "2.62",
-      "date": "2026-12-23",
-      "note": "Chat: the two ask-free switches in the + menu are now one: Use all active tools without asking. Switch on the tools you want for the chat, turn it on, and they run without asking. Tools you switch on later join in. Changing a file on your PC still always asks."
+      "v": "2.83",
+      "date": "2026-12-25",
+      "note": "Chat: new mic button next to the message box types what you say. Click, speak, click again to stop. Works even when Voice is off, cuts at pauses so long talks work, and Esc cancels."
     },
     {
-      "v": "2.61",
-      "date": "2026-12-23",
-      "note": "Tools: the Browser tool has a new switch, Let the AI see screenshots. It is off by default because text-only models can not read images. Turn it on if you load a vision model."
+      "v": "2.82",
+      "date": "2026-12-25",
+      "note": "Chat AI can now check, configure, start, pause/stop and message the always-on agent (new built-in tools). Changing settings, starting it and messaging it each ask you to approve first."
     },
     {
-      "v": "2.60",
-      "date": "2026-12-23",
-      "note": "The built-in updater now looks for new versions at the project's new GitHub address (B1FL/esoteric)."
+      "v": "2.81",
+      "date": "2026-12-25",
+      "note": "Always-on agent: new All past logs section. Every cycle is kept (searchable, newest first) and Show steps lists what the agent thought and each tool it called. Non-stop mode no longer has a finish tool, so it cannot stop itself."
     },
     {
-      "v": "2.59",
-      "date": "2026-12-23",
-      "note": "Esoteric can now update itself: Menu, Updates has a new Esoteric row. Check now looks for a newer release on GitHub, and Update downloads it, checks it, saves a backup, replaces only the program files (never your chats, models or settings) and restarts."
+      "v": "2.80",
+      "date": "2026-12-24",
+      "note": "Always-on agent: new Non-stop mode. It never sleeps, has no step or hourly limit, finishes jobs instead of leaving them half done, can pause a few seconds to watch things, and when its context fills it saves notes and carries on at once."
     },
     {
-      "v": "2.58",
-      "date": "2026-12-23",
-      "note": "The app icon file is now named esoteric.ico (it was pyre.ico). Shortcut setup uses it directly."
+      "v": "2.79",
+      "date": "2026-12-24",
+      "note": "Voice: fixed the \"Non UTF8 encoded string\" error when a reply had curly quotes, long dashes or accented letters. Text is now turned into plain characters before it is spoken."
     },
     {
-      "v": "2.57",
-      "date": "2026-12-23",
-      "note": "New Statistics window in the menu: hours a model was loaded, power used, tasks finished and tokens in the past 24 hours, average speed per model, a 14-day table, and a list of past runs. Recording starts with this version."
+      "v": "2.78",
+      "date": "2026-12-24",
+      "note": "Transcribe is clearer about being audio only: no video frames are cut for it. The options card says so, and a video can be switched between watching it and audio only."
     },
     {
-      "v": "2.56",
-      "date": "2026-12-23",
-      "note": "Chat: the first upward flick while the AI is thinking now lets go of the bottom immediately, so the page no longer snaps you back down in the middle of a swipe."
+      "v": "2.77",
+      "date": "2026-12-24",
+      "note": "Transcribe: attach any audio or video from the chat + menu and get a written transcript of everything said (any length), as .txt and subtitle files, also saved in a transcripts folder. Cuts are made at pauses so words are not split. The AI can summarise or work from it."
     },
     {
-      "v": "2.55",
-      "date": "2026-12-23",
-      "note": "Chat: scrolling while the AI is thinking is smooth again, and opening the Thinking bubble no longer flashes (PC and phone). The page no longer rewrites the scroll position or the parts around the bubble on every update."
+      "v": "2.76",
+      "date": "2026-12-24",
+      "note": "Video: also reads videos that do not state their own length (screen recordings, streams)."
     },
     {
-      "v": "2.54",
-      "date": "2026-12-23",
-      "note": "Drag to reorder: click and drag your chat model cards, image models, video models and upscalers into the order you want. The order is saved on the PC and the phone page uses it too."
+      "v": "2.75",
+      "date": "2026-12-24",
+      "note": "Video: a vision model can now watch a video. Attach it in the chat (plus menu, or drag it in); Esoteric cuts frames labelled with their times and writes down what is said, using ffmpeg and the voice listening model. Choose how many frames and how detailed in Menu, Video, or for one video right in the chat card."
     }
   ]
 }
