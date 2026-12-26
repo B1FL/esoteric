@@ -1,10 +1,15 @@
 {
-  "version": "2.91",
-  "date": "2026-12-25",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v2.91.zip",
-  "sha256": "c76919f9eeafe41bbd9dff03d3482afd2255b3aa047da22aa70f75203e5071b6",
-  "size": 462743,
+  "version": "2.92",
+  "date": "2026-12-26",
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v2.92.zip",
+  "sha256": "41ca54beb1e0b53692f37a4470ec981a46a53dca5a5471b7d6348e92b58e30b0",
+  "size": 463451,
   "history": [
+    {
+      "v": "2.92",
+      "date": "2026-12-26",
+      "note": "Chats now get a short, tidy title written by the AI after the first answer, instead of the first words of your message. A title you type yourself is never replaced."
+    },
     {
       "v": "2.91",
       "date": "2026-12-25",
@@ -59,11 +64,6 @@
       "v": "2.81",
       "date": "2026-12-25",
       "note": "Always-on agent: new All past logs section. Every cycle is kept (searchable, newest first) and Show steps lists what the agent thought and each tool it called. Non-stop mode no longer has a finish tool, so it cannot stop itself."
-    },
-    {
-      "v": "2.80",
-      "date": "2026-12-24",
-      "note": "Always-on agent: new Non-stop mode. It never sleeps, has no step or hourly limit, finishes jobs instead of leaving them half done, can pause a few seconds to watch things, and when its context fills it saves notes and carries on at once."
     }
   ]
 }
