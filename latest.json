@@ -1,10 +1,15 @@
 {
-  "version": "3.17",
+  "version": "3.18",
   "date": "2026-12-26",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.17.zip",
-  "sha256": "d06b009d6b915ca472f736bbce447f417974b134a9c342e4b69c94f675a59d9b",
-  "size": 525422,
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.18.zip",
+  "sha256": "800c4251a62bf590fb9731803740380e1bed4db308ee0fd42c701445191bc87b",
+  "size": 525460,
   "history": [
+    {
+      "v": "3.18",
+      "date": "2026-12-26",
+      "note": "The example name in the memory box is now a generic one."
+    },
     {
       "v": "3.17",
       "date": "2026-12-26",
@@ -59,11 +64,6 @@
       "v": "3.07",
       "date": "2026-12-26",
       "note": "Chat: answers now appear at an even, smooth pace instead of in bursts, and code blocks have a cleaner header with the language name and a Copy button that changes to Copied."
-    },
-    {
-      "v": "3.06",
-      "date": "2026-12-26",
-      "note": "Plain error messages: instead of raw error text, Esoteric now says what went wrong and what to do next (for example when a port is already in use, a file is missing, the drive is full, the model stopped, or Esoteric cannot start)."
     }
   ]
 }
