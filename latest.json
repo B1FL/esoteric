@@ -1,10 +1,20 @@
 {
-  "version": "3.18",
-  "date": "2026-12-26",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.18.zip",
-  "sha256": "800c4251a62bf590fb9731803740380e1bed4db308ee0fd42c701445191bc87b",
-  "size": 525460,
+  "version": "3.20",
+  "date": "2026-12-27",
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.20.zip",
+  "sha256": "a182293eba392524281206b3a1c40392b9d1176a87fb013652b5f84f0ab2ace3",
+  "size": 530638,
   "history": [
+    {
+      "v": "3.20",
+      "date": "2026-12-27",
+      "note": "Everything now moves smoothly, with one speed and feel: the model tabs slide sideways, the chat slides in and out (also to full screen), and settings, menus, pop-ups, lists and messages open and close with an animation. If Windows is set to reduce animations, Esoteric follows that."
+    },
+    {
+      "v": "3.19",
+      "date": "2026-12-27",
+      "note": "Chat: drag the bar beside the chat list to resize it or slide it out of the way (or use the new button, or Ctrl+B). A turning ring replaces the blinking block while the AI works. The Image, Video and Upscaling tabs now have the same glass as the chat models."
+    },
     {
       "v": "3.18",
       "date": "2026-12-26",
@@ -54,16 +64,6 @@
       "v": "3.09",
       "date": "2026-12-26",
       "note": "Keyboard shortcuts: press ? (or open Menu > Keyboard shortcuts) to see every shortcut in one list."
-    },
-    {
-      "v": "3.08",
-      "date": "2026-12-26",
-      "note": "Command palette: press Ctrl+K to search your chats, start or stop models, switch themes and open any setting."
-    },
-    {
-      "v": "3.07",
-      "date": "2026-12-26",
-      "note": "Chat: answers now appear at an even, smooth pace instead of in bursts, and code blocks have a cleaner header with the language name and a Copy button that changes to Copied."
     }
   ]
 }
