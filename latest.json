@@ -1,10 +1,20 @@
 {
-  "version": "3.20",
+  "version": "3.22",
   "date": "2026-12-27",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.20.zip",
-  "sha256": "a182293eba392524281206b3a1c40392b9d1176a87fb013652b5f84f0ab2ace3",
-  "size": 530638,
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.22.zip",
+  "sha256": "3957012b2a8fe12fc6b91bee1c4ffd6f498bae0ad7904676809d26760f4f3963",
+  "size": 541024,
   "history": [
+    {
+      "v": "3.22",
+      "date": "2026-12-27",
+      "note": "The chat and phone addresses now say esoteric instead of the old app name. Old bookmarks still work and take you to the new address."
+    },
+    {
+      "v": "3.21",
+      "date": "2026-12-27",
+      "note": "Your theme now follows you everywhere: the popped-out chat, other windows and your phone all match the theme you picked last, and change with it. The phone pages got the same glass and animations as the PC, and the chat on the phone has a button back to your models."
+    },
     {
       "v": "3.20",
       "date": "2026-12-27",
@@ -54,16 +64,6 @@
       "v": "3.11",
       "date": "2026-12-26",
       "note": "Four new themes: Glass Dark, Glass Light, Professional Dark and Professional Light."
-    },
-    {
-      "v": "3.10",
-      "date": "2026-12-26",
-      "note": "Chats can be exported as a clean PDF (opens your print window, choose Save as PDF) or as tidier Markdown with the model name and date."
-    },
-    {
-      "v": "3.09",
-      "date": "2026-12-26",
-      "note": "Keyboard shortcuts: press ? (or open Menu > Keyboard shortcuts) to see every shortcut in one list."
     }
   ]
 }
