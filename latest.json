@@ -1,69 +1,69 @@
 {
-  "version": "3.22",
+  "version": "3.33",
   "date": "2026-12-27",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.22.zip",
-  "sha256": "3957012b2a8fe12fc6b91bee1c4ffd6f498bae0ad7904676809d26760f4f3963",
-  "size": 541024,
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.33.zip",
+  "sha256": "e553c2a949af7e3d3704a4fc416ba85fcb4485209f9214eb813b28a3e4d7e961",
+  "size": 1008643,
   "history": [
+    {
+      "v": "3.33",
+      "date": "2026-12-27",
+      "note": "Fixed the first launch of a brand-new install, which could say Esoteric did not start. The read-me now covers Connections and phone alerts."
+    },
+    {
+      "v": "3.32",
+      "date": "2026-12-27",
+      "note": "Phone access shows one QR code instead of several. It always uses the best address you have: the secure one, then Tailscale, then home Wi-Fi."
+    },
+    {
+      "v": "3.31",
+      "date": "2026-12-27",
+      "note": "Approvals on your phone. When the AI needs your OK, the question also shows on your phone with Allow and Don't allow, and your phone can alert you (Phone access, Approvals and alerts). You are also told when a long task is finished. Jobs started from the phone now keep going on websites after the screen locks."
+    },
+    {
+      "v": "3.30",
+      "date": "2026-12-27",
+      "note": "The Shadow and Light Shadow themes now have slow, silky smoke drifting behind the glass, in the launcher, the chat and on the phone."
+    },
+    {
+      "v": "3.29",
+      "date": "2026-12-27",
+      "note": "The AI is much better at working on websites. It can now see a real picture of the page, resize and crop photos to what a site asks for, and it is shown what changed after every step, so error messages no longer get missed. Fixed: some buttons, like Publish on YouTube, were invisible to it."
+    },
+    {
+      "v": "3.28",
+      "date": "2026-12-27",
+      "note": "The step limit can now also be changed in the Connections window. It is the same setting as in the chat Settings, so changing one changes both."
+    },
+    {
+      "v": "3.27",
+      "date": "2026-12-27",
+      "note": "You can now set how many steps the AI may take before it stops and reports: automatic, your own number, or no limit (chat Settings). Very long tasks no longer run out of room: when the model's memory gets full, the oldest tool results are shortened so it can carry on."
+    },
+    {
+      "v": "3.26",
+      "date": "2026-12-27",
+      "note": "The AI now always ends a task with a written report: what it did, what did not work, and what it needs from you. Before, long tasks could just stop on a tool step. Tasks on files and websites also get 60 steps instead of 40. Say \"no report\" in your message to skip it."
+    },
+    {
+      "v": "3.25",
+      "date": "2026-12-27",
+      "note": "New switch in Your files: let the AI read everything on this PC. It can open any file by its full path, find files by name on every drive, and look at photos if the model has vision. It is reading only, and places that hold passwords and sign-ins stay closed."
+    },
+    {
+      "v": "3.24",
+      "date": "2026-12-27",
+      "note": "Connections now show which account you are signed in with. For YouTube you see every channel under that login and pick what the AI may do with each one: Off, Look only, or Use. New channels start switched off, and the AI cannot switch to a channel you did not pick."
+    },
+    {
+      "v": "3.23",
+      "date": "2026-12-27",
+      "note": "New: Connections (Menu, Connections). Sign in to YouTube, GitHub, TikTok, Instagram, Gmail, Proton Mail and other sites, with as many accounts per site as you like, and your chats can use them. Every account has an on/off switch, also per chat in the + menu, and you can ask the chat to add a new one. Sending, posting and deleting always ask you first."
+    },
     {
       "v": "3.22",
       "date": "2026-12-27",
       "note": "The chat and phone addresses now say esoteric instead of the old app name. Old bookmarks still work and take you to the new address."
-    },
-    {
-      "v": "3.21",
-      "date": "2026-12-27",
-      "note": "Your theme now follows you everywhere: the popped-out chat, other windows and your phone all match the theme you picked last, and change with it. The phone pages got the same glass and animations as the PC, and the chat on the phone has a button back to your models."
-    },
-    {
-      "v": "3.20",
-      "date": "2026-12-27",
-      "note": "Everything now moves smoothly, with one speed and feel: the model tabs slide sideways, the chat slides in and out (also to full screen), and settings, menus, pop-ups, lists and messages open and close with an animation. If Windows is set to reduce animations, Esoteric follows that."
-    },
-    {
-      "v": "3.19",
-      "date": "2026-12-27",
-      "note": "Chat: drag the bar beside the chat list to resize it or slide it out of the way (or use the new button, or Ctrl+B). A turning ring replaces the blinking block while the AI works. The Image, Video and Upscaling tabs now have the same glass as the chat models."
-    },
-    {
-      "v": "3.18",
-      "date": "2026-12-26",
-      "note": "The example name in the memory box is now a generic one."
-    },
-    {
-      "v": "3.17",
-      "date": "2026-12-26",
-      "note": "Every theme is now glass, in its own colours and with its own backdrop. The two separate Glass themes are gone, since they are no longer needed."
-    },
-    {
-      "v": "3.16",
-      "date": "2026-12-26",
-      "note": "Every theme now follows the same professional standard: calmer surfaces, one accent colour, no glow, and easy-to-read text. Glass Dark and Glass Light are rebuilt with clear panes, bright edges and a backdrop you can see through them. The theme picker shows small previews."
-    },
-    {
-      "v": "3.15",
-      "date": "2026-12-26",
-      "note": "The two voice buttons now look different: the microphone is speech to text, and a labelled Talk button with sound bars is for talking with the AI."
-    },
-    {
-      "v": "3.14",
-      "date": "2026-12-26",
-      "note": "A full polish pass. The chat is reorganized: chats grouped by day, a tidier sidebar, your messages on the right, a cleaner toolbar and starter ideas. Model cards show full names and line up, the menu fits on screen with icons, and the chat opens instantly. Esoteric also uses less of your PC in the background. Auto-stop now works while a chat is open. Llama chat was removed."
-    },
-    {
-      "v": "3.13",
-      "date": "2026-12-26",
-      "note": "The two Glass themes are more see-through, with soft colour shapes behind the panels."
-    },
-    {
-      "v": "3.12",
-      "date": "2026-12-26",
-      "note": "The Search button is gone from the top bar. Ctrl+K still opens the search."
-    },
-    {
-      "v": "3.11",
-      "date": "2026-12-26",
-      "note": "Four new themes: Glass Dark, Glass Light, Professional Dark and Professional Light."
     }
   ]
 }
