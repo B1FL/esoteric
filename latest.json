@@ -1,69 +1,69 @@
 {
-  "version": "2.92",
+  "version": "3.13",
   "date": "2026-12-26",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v2.92.zip",
-  "sha256": "41ca54beb1e0b53692f37a4470ec981a46a53dca5a5471b7d6348e92b58e30b0",
-  "size": 463451,
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.13.zip",
+  "sha256": "54e445a501aa4ff5b21b98e137341421f82c27f042098259c343df97bcfd58ca",
+  "size": 506832,
   "history": [
     {
-      "v": "2.92",
+      "v": "3.13",
       "date": "2026-12-26",
-      "note": "Chats now get a short, tidy title written by the AI after the first answer, instead of the first words of your message. A title you type yourself is never replaced."
+      "note": "The two Glass themes are more see-through, with soft colour shapes behind the panels."
     },
     {
-      "v": "2.91",
-      "date": "2026-12-25",
-      "note": "Drive scan now works with any Node.js version (it saves plain files instead of using a database)."
+      "v": "3.12",
+      "date": "2026-12-26",
+      "note": "The Search button is gone from the top bar. Ctrl+K still opens the search."
     },
     {
-      "v": "2.90",
-      "date": "2026-12-25",
-      "note": "Your files: scan a whole drive (names, sizes and dates only) and let the AI look through it. It can show what takes the space, find old files, cache and temp folders, and exact duplicate files. Read-only; saved in the drivescan folder. New switch in Menu → Your files."
+      "v": "3.11",
+      "date": "2026-12-26",
+      "note": "Four new themes: Glass Dark, Glass Light, Professional Dark and Professional Light."
     },
     {
-      "v": "2.89",
-      "date": "2026-12-25",
-      "note": "Your files: the AI can now move files and folders between your shared folders (new switch in Menu → Your files). It never deletes or overwrites, the chat asks before it moves anything, and every move is logged so the AI can undo it. The always-on agent can no longer create, edit or move files, because those need your approval."
+      "v": "3.10",
+      "date": "2026-12-26",
+      "note": "Chats can be exported as a clean PDF (opens your print window, choose Save as PDF) or as tidier Markdown with the model name and date."
     },
     {
-      "v": "2.88",
-      "date": "2026-12-25",
-      "note": "Python in chat: clearer error messages (only your code's part of the traceback) and a proper time-limit message."
+      "v": "3.09",
+      "date": "2026-12-26",
+      "note": "Keyboard shortcuts: press ? (or open Menu > Keyboard shortcuts) to see every shortcut in one list."
     },
     {
-      "v": "2.87",
-      "date": "2026-12-25",
-      "note": "The chat AI can now run Python. A new built-in tool runs Python 3 in a locked-down sandbox in the page (no internet, no access to your files) with numpy, pandas, scipy, sympy and matplotlib bundled in Esoteric's pyodide folder. Charts it draws show in the chat."
+      "v": "3.08",
+      "date": "2026-12-26",
+      "note": "Command palette: press Ctrl+K to search your chats, start or stop models, switch themes and open any setting."
     },
     {
-      "v": "2.86",
-      "date": "2026-12-25",
-      "note": "Dictation: fixed the listening model getting stuck repeating a word (\"does does does…\"). Repeated runs are cut down, impossible answers are dropped, and a phrase falls back to the last good live text."
+      "v": "3.07",
+      "date": "2026-12-26",
+      "note": "Chat: answers now appear at an even, smooth pace instead of in bursts, and code blocks have a cleaner header with the language name and a Copy button that changes to Copied."
     },
     {
-      "v": "2.85",
-      "date": "2026-12-25",
-      "note": "Dictation is faster: it checks for new words about three times a second, runs three listening jobs at once at normal priority so a new phrase never waits behind an older one, and finishes a phrase after a shorter pause."
+      "v": "3.06",
+      "date": "2026-12-26",
+      "note": "Plain error messages: instead of raw error text, Esoteric now says what went wrong and what to do next (for example when a port is already in use, a file is missing, the drive is full, the model stopped, or Esoteric cannot start)."
     },
     {
-      "v": "2.84",
-      "date": "2026-12-25",
-      "note": "Dictation (mic button in chat) now shows your words live as you speak, a phrase at a time, instead of only after you stop. Typing yourself while it listens is kept."
+      "v": "3.05",
+      "date": "2026-12-26",
+      "note": "New Quick start (Menu > Quick start): it checks your graphics card, picks the biggest model that fits it, and with one click starts the model and sends your first question in the chat."
     },
     {
-      "v": "2.83",
-      "date": "2026-12-25",
-      "note": "Chat: new mic button next to the message box types what you say. Click, speak, click again to stop. Works even when Voice is off, cuts at pauses so long talks work, and Esc cancels."
+      "v": "3.04",
+      "date": "2026-12-26",
+      "note": "Calmer themes: each theme now uses one accent colour in lighter and darker shades, instead of several competing colours. Model cards all use the same accent stripe. Status colours (green, yellow, red) are unchanged."
     },
     {
-      "v": "2.82",
-      "date": "2026-12-25",
-      "note": "Chat AI can now check, configure, start, pause/stop and message the always-on agent (new built-in tools). Changing settings, starting it and messaging it each ask you to approve first."
+      "v": "3.03",
+      "date": "2026-12-26",
+      "note": "One logo and wordmark everywhere: the new ESOTERIC wordmark sits next to the arch mark in the header, the first-run Welcome screen and the phone page; the tab icon, shortcut icon and phone icon use the same mark."
     },
     {
-      "v": "2.81",
-      "date": "2026-12-25",
-      "note": "Always-on agent: new All past logs section. Every cycle is kept (searchable, newest first) and Show steps lists what the agent thought and each tool it called. Non-stop mode no longer has a finish tool, so it cannot stop itself."
+      "v": "3.02",
+      "date": "2026-12-26",
+      "note": "Progress bars with a time estimate: a drive scan shows a percentage and time left (based on the last scan of that drive, or how much is stored on it), the duplicate check shows time left, and a model load shows a bar and time left based on how long that model took last time."
     }
   ]
 }
