@@ -1,10 +1,20 @@
 {
-  "version": "3.13",
+  "version": "3.15",
   "date": "2026-12-26",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.13.zip",
-  "sha256": "54e445a501aa4ff5b21b98e137341421f82c27f042098259c343df97bcfd58ca",
-  "size": 506832,
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.15.zip",
+  "sha256": "860874f4bec149d82aea3e6c5300b18048c063f016da01cd66ef3db6185887ee",
+  "size": 512634,
   "history": [
+    {
+      "v": "3.15",
+      "date": "2026-12-26",
+      "note": "The two voice buttons now look different: the microphone is speech to text, and a labelled Talk button with sound bars is for talking with the AI."
+    },
+    {
+      "v": "3.14",
+      "date": "2026-12-26",
+      "note": "A full polish pass. The chat is reorganized: chats grouped by day, a tidier sidebar, your messages on the right, a cleaner toolbar and starter ideas. Model cards show full names and line up, the menu fits on screen with icons, and the chat opens instantly. Esoteric also uses less of your PC in the background. Auto-stop now works while a chat is open. Llama chat was removed."
+    },
     {
       "v": "3.13",
       "date": "2026-12-26",
@@ -54,16 +64,6 @@
       "v": "3.04",
       "date": "2026-12-26",
       "note": "Calmer themes: each theme now uses one accent colour in lighter and darker shades, instead of several competing colours. Model cards all use the same accent stripe. Status colours (green, yellow, red) are unchanged."
-    },
-    {
-      "v": "3.03",
-      "date": "2026-12-26",
-      "note": "One logo and wordmark everywhere: the new ESOTERIC wordmark sits next to the arch mark in the header, the first-run Welcome screen and the phone page; the tab icon, shortcut icon and phone icon use the same mark."
-    },
-    {
-      "v": "3.02",
-      "date": "2026-12-26",
-      "note": "Progress bars with a time estimate: a drive scan shows a percentage and time left (based on the last scan of that drive, or how much is stored on it), the duplicate check shows time left, and a model load shows a bar and time left based on how long that model took last time."
     }
   ]
 }
