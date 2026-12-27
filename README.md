@@ -30,6 +30,12 @@ To remove it, delete the folder. Nothing else on your PC is changed.
 |---|---|
 | **Chat** | Talk to local models with thinking, tools and long chats. Works from your phone too, at home or away. |
 | **Connections** | Let the AI use sites you sign in to, like YouTube. Each account can be off, look only, or ask before every change. |
+| **Live preview** | When the AI writes a web page, chart or document, it opens beside the chat and updates as you ask for changes. |
+| **Versions** | Try a question a different way without losing the first answer. |
+| **Temporary chat** | A chat that is never saved, with memory off. |
+| **Ask from anywhere** | Press a shortcut in any program to have the AI explain, rewrite, translate or summarize the text or picture you selected. |
+| **Scheduled jobs** | Have the AI do something at a set time, like a news summary every morning, and tell you when it is done. |
+| **Activity log** | See everything the AI opened, changed, sent or ran, and undo file edits, moves and memories one by one. |
 | **Phone approvals** | Get an encrypted alert when the AI needs your OK or finishes a long job, and answer from your phone. |
 | **Find models** | Search Hugging Face and download models with pause, resume and a disk-space check. |
 | **Auto-tune** | Tests your PC and saves speed presets (fastest, balanced, huge context). A separate tuner finds the best settings for Mixture-of-Experts models. |

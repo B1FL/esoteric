@@ -1,10 +1,55 @@
 {
-  "version": "3.33",
+  "version": "3.42",
   "date": "2026-12-27",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.33.zip",
-  "sha256": "e553c2a949af7e3d3704a4fc416ba85fcb4485209f9214eb813b28a3e4d7e961",
-  "size": 1008643,
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.42.zip",
+  "sha256": "a96804b1ec2c70912147c96b7b65186a2167af79515a6040d5eab6789a741323",
+  "size": 1084089,
   "history": [
+    {
+      "v": "3.42",
+      "date": "2026-12-27",
+      "note": "New: Activity log (Menu, Activity log). One page with everything the AI opened, changed, sent or ran: chats, scheduled jobs, the always-on agent, your accounts and OpenCode. Search it, filter it, and undo file edits, new files, moves and memories one by one."
+    },
+    {
+      "v": "3.41",
+      "date": "2026-12-27",
+      "note": "Scheduled jobs now has a line icon like the rest of the menu."
+    },
+    {
+      "v": "3.40",
+      "date": "2026-12-27",
+      "note": "New: scheduled jobs (Menu, Scheduled jobs). Tell the AI what to do and when, like a news summary every morning, and it does it by itself and keeps the result as a chat. It can tell you with a Windows message and an alert on your phone, only when there is something new if you like. The live preview is also sealed off more tightly."
+    },
+    {
+      "v": "3.39",
+      "date": "2026-12-27",
+      "note": "New: live preview. Ask for a web page, chart, drawing or document and it opens beside the chat while it is being written. Ask for a change and the preview updates; the arrows go back to earlier ones. Previews run sealed off and offline. A page that needs a website asks you first."
+    },
+    {
+      "v": "3.38",
+      "date": "2026-12-27",
+      "note": "New: versions. Editing a question or pressing Regenerate no longer throws the old answer away. Use the arrows under the message to go back and forth, and each version keeps everything that came after it. Regenerate now works on any answer, and New chat from here copies the chat up to that point."
+    },
+    {
+      "v": "3.37",
+      "date": "2026-12-27",
+      "note": "New: Temporary chat. Press the dashed bubble next to New chat. The chat is not saved, the AI cannot use its memory, its tool steps stay out of the activity log and transcripts are not written to disk. Press Keep this chat if you change your mind."
+    },
+    {
+      "v": "3.36",
+      "date": "2026-12-27",
+      "note": "Ask from anywhere now works with pictures. Copy a picture or take a screenshot, or select a photo file, then press the shortcut: the box can say what it is, explain it, copy the text out of it or translate that text. You can also paste or drop a picture into the box."
+    },
+    {
+      "v": "3.35",
+      "date": "2026-12-27",
+      "note": "New: Ask from anywhere (Menu, Ask from anywhere). Press a shortcut in any Windows program and a small box opens. Select text first and it can explain, summarize, rewrite, fix the spelling or translate it, and put the new text back. It uses the model on this PC and is off until you switch it on."
+    },
+    {
+      "v": "3.34",
+      "date": "2026-12-27",
+      "note": "The phone page now has four tabs: Home, Models, Stats and Settings. You can see your statistics, pick a theme (for everything or only that phone), watch downloads, and, if you allow it in Phone access, change model settings, auto-stop, the heat limit and the step limit, and restart Esoteric."
+    },
     {
       "v": "3.33",
       "date": "2026-12-27",
@@ -19,51 +64,6 @@
       "v": "3.31",
       "date": "2026-12-27",
       "note": "Approvals on your phone. When the AI needs your OK, the question also shows on your phone with Allow and Don't allow, and your phone can alert you (Phone access, Approvals and alerts). You are also told when a long task is finished. Jobs started from the phone now keep going on websites after the screen locks."
-    },
-    {
-      "v": "3.30",
-      "date": "2026-12-27",
-      "note": "The Shadow and Light Shadow themes now have slow, silky smoke drifting behind the glass, in the launcher, the chat and on the phone."
-    },
-    {
-      "v": "3.29",
-      "date": "2026-12-27",
-      "note": "The AI is much better at working on websites. It can now see a real picture of the page, resize and crop photos to what a site asks for, and it is shown what changed after every step, so error messages no longer get missed. Fixed: some buttons, like Publish on YouTube, were invisible to it."
-    },
-    {
-      "v": "3.28",
-      "date": "2026-12-27",
-      "note": "The step limit can now also be changed in the Connections window. It is the same setting as in the chat Settings, so changing one changes both."
-    },
-    {
-      "v": "3.27",
-      "date": "2026-12-27",
-      "note": "You can now set how many steps the AI may take before it stops and reports: automatic, your own number, or no limit (chat Settings). Very long tasks no longer run out of room: when the model's memory gets full, the oldest tool results are shortened so it can carry on."
-    },
-    {
-      "v": "3.26",
-      "date": "2026-12-27",
-      "note": "The AI now always ends a task with a written report: what it did, what did not work, and what it needs from you. Before, long tasks could just stop on a tool step. Tasks on files and websites also get 60 steps instead of 40. Say \"no report\" in your message to skip it."
-    },
-    {
-      "v": "3.25",
-      "date": "2026-12-27",
-      "note": "New switch in Your files: let the AI read everything on this PC. It can open any file by its full path, find files by name on every drive, and look at photos if the model has vision. It is reading only, and places that hold passwords and sign-ins stay closed."
-    },
-    {
-      "v": "3.24",
-      "date": "2026-12-27",
-      "note": "Connections now show which account you are signed in with. For YouTube you see every channel under that login and pick what the AI may do with each one: Off, Look only, or Use. New channels start switched off, and the AI cannot switch to a channel you did not pick."
-    },
-    {
-      "v": "3.23",
-      "date": "2026-12-27",
-      "note": "New: Connections (Menu, Connections). Sign in to YouTube, GitHub, TikTok, Instagram, Gmail, Proton Mail and other sites, with as many accounts per site as you like, and your chats can use them. Every account has an on/off switch, also per chat in the + menu, and you can ask the chat to add a new one. Sending, posting and deleting always ask you first."
-    },
-    {
-      "v": "3.22",
-      "date": "2026-12-27",
-      "note": "The chat and phone addresses now say esoteric instead of the old app name. Old bookmarks still work and take you to the new address."
     }
   ]
 }
