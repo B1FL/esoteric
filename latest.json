@@ -1,10 +1,20 @@
 {
-  "version": "3.15",
+  "version": "3.17",
   "date": "2026-12-26",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.15.zip",
-  "sha256": "860874f4bec149d82aea3e6c5300b18048c063f016da01cd66ef3db6185887ee",
-  "size": 512634,
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.17.zip",
+  "sha256": "d06b009d6b915ca472f736bbce447f417974b134a9c342e4b69c94f675a59d9b",
+  "size": 525422,
   "history": [
+    {
+      "v": "3.17",
+      "date": "2026-12-26",
+      "note": "Every theme is now glass, in its own colours and with its own backdrop. The two separate Glass themes are gone, since they are no longer needed."
+    },
+    {
+      "v": "3.16",
+      "date": "2026-12-26",
+      "note": "Every theme now follows the same professional standard: calmer surfaces, one accent colour, no glow, and easy-to-read text. Glass Dark and Glass Light are rebuilt with clear panes, bright edges and a backdrop you can see through them. The theme picker shows small previews."
+    },
     {
       "v": "3.15",
       "date": "2026-12-26",
@@ -54,16 +64,6 @@
       "v": "3.06",
       "date": "2026-12-26",
       "note": "Plain error messages: instead of raw error text, Esoteric now says what went wrong and what to do next (for example when a port is already in use, a file is missing, the drive is full, the model stopped, or Esoteric cannot start)."
-    },
-    {
-      "v": "3.05",
-      "date": "2026-12-26",
-      "note": "New Quick start (Menu > Quick start): it checks your graphics card, picks the biggest model that fits it, and with one click starts the model and sends your first question in the chat."
-    },
-    {
-      "v": "3.04",
-      "date": "2026-12-26",
-      "note": "Calmer themes: each theme now uses one accent colour in lighter and darker shades, instead of several competing colours. Model cards all use the same accent stripe. Status colours (green, yellow, red) are unchanged."
     }
   ]
 }
