@@ -1,69 +1,69 @@
 {
-  "version": "3.57",
+  "version": "3.74",
   "date": "2026-12-28",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.57.zip",
-  "sha256": "f9d753f04e9cb832b3dadb36631debe9f7bfd17f450796ee125f3b9e5972b7cf",
-  "size": 1261266,
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.74.zip",
+  "sha256": "7ffc2966b2b1ceaa71f32c352ff75636983c9b47ea8a5d05fefce6ec570c9a53",
+  "size": 1274526,
   "history": [
     {
-      "v": "3.57",
+      "v": "3.74",
       "date": "2026-12-28",
-      "note": "Project memory, in Code and in the chat. The AI keeps short notes for each project: how to run it, what you prefer, what went wrong before. New chats in the project start with them. Each new note shows in the chat with Undo, and you can see, change, add or switch them off."
+      "note": "After a check of a page or program, Code compares the picture with every point you asked for, so it no longer reports something as done that the picture does not show."
     },
     {
-      "v": "3.56",
+      "v": "3.73",
       "date": "2026-12-28",
-      "note": "Languages: shows when a newer version is out. Small updates have an Update button, bigger steps say first what they mean. Node, which Esoteric itself runs on, is updated safely: Esoteric closes, updates and opens again by itself. Languages is now also in the main menu."
+      "note": "The reviewer may also build the project and filter the output of its tests, gets more room to think, and writes its report before its memory is full."
     },
     {
-      "v": "3.55",
+      "v": "3.72",
       "date": "2026-12-28",
-      "note": "Esoteric Code: Languages. A page that shows which programming languages this PC is ready for, tests each with a small program, and installs a missing one with a click through Windows' own installer."
+      "note": "The coding AI is told that a test build can be much slower than the finished program, so it does not hunt a bug that is not there."
     },
     {
-      "v": "3.54",
-      "date": "2026-12-27",
-      "note": "Esoteric Code: Fix this. When a command you ran fails, a program you opened crashes, or the previewed page has errors, one click sends the AI the error with the details it needs: the output, the error code, and the files and lines it names."
+      "v": "3.71",
+      "date": "2026-12-28",
+      "note": "Project notes that are a little too long are shortened instead of refused."
     },
     {
-      "v": "3.53",
-      "date": "2026-12-27",
-      "note": "Esoteric Code: Full auto. The button next to Plan, Build and Review now has three choices per chat: Ask first, Auto-allow and Full auto. With Full auto nothing waits for you, and the project is saved first so you can go back. With Auto-allow, big jobs start their parts by themselves."
+      "v": "3.70",
+      "date": "2026-12-28",
+      "note": "The coding AI no longer gets stuck on a test for a small thing, and is told when its own command cut a build short."
     },
     {
-      "v": "3.52",
-      "date": "2026-12-27",
-      "note": "Esoteric Code: an Auto-allow switch next to Plan, Build and Review. Turn it on before a long job and normal commands and changes run without asking, so you can walk away. Deleting, sending things online and other risky things still wait for you."
+      "v": "3.69",
+      "date": "2026-12-28",
+      "note": "The coding AI can no longer think for minutes before it does something: after a while it is told to decide and go on."
     },
     {
-      "v": "3.51",
-      "date": "2026-12-27",
-      "note": "Esoteric Code: save points. Save a whole project when it works, and go back to it anytime under Saves, including files that commands made or changed. What you have is saved first, so going back can be reversed. Pressing Enter in a small window no longer opens it again."
+      "v": "3.68",
+      "date": "2026-12-28",
+      "note": "The coding AI is told when the program it wants to test is older than its last change, so it never tests an old version."
     },
     {
-      "v": "3.50",
-      "date": "2026-12-27",
-      "note": "Esoteric Code: Click to change. Press the button above the preview, click a part of the page, and say what should change. The AI is told exactly which part it is, its styles, and the file and line it is written in. Works for plain pages and for pages from a dev server."
+      "v": "3.67",
+      "date": "2026-12-28",
+      "note": "When a check shows that something does not work, the coding AI now looks for the fault in its own code first, instead of blaming the check. Dragging in tested programs works at a human speed."
     },
     {
-      "v": "3.49",
-      "date": "2026-12-27",
-      "note": "Esoteric Code tries out Windows programs it builds: it starts them, clicks and types in their windows in the background, finds crashes, freezes, error boxes and layout faults, and looks at pictures if the model can see. Programs that only react to the real mouse can use it too, after asking. An Open the app button starts the finished program."
+      "v": "3.66",
+      "date": "2026-12-28",
+      "note": "The coding AI can drag and use the mouse wheel in programs it tests, clicks also work in programs that draw themselves, and controls without a name are reported. Successful commands with filtered output no longer count as failed."
     },
     {
-      "v": "3.48",
-      "date": "2026-12-27",
-      "note": "Esoteric Code: a Preview button at the top of the chat opens and closes your website next to it."
+      "v": "3.65",
+      "date": "2026-12-28",
+      "note": "Plan and Review may ask which tools and versions are installed on your PC, like rustc --version."
     },
     {
-      "v": "3.47",
-      "date": "2026-12-27",
-      "note": "Esoteric Code checks its own web pages. Before it says a page is done, it opens it in a hidden browser, finds errors, missing files, dead links and layout problems on a computer and a phone, can click and type to try it out, looks at pictures of it if the model can see, and fixes what is wrong."
+      "v": "3.64",
+      "date": "2026-12-28",
+      "note": "Project memory drops notes that are no longer true, like a problem that has been fixed. Chats of one project know which servers of the project are already running and can restart them."
     },
     {
-      "v": "3.46",
-      "date": "2026-12-27",
-      "note": "The Code button at the top closes Code again when it is already open."
+      "v": "3.63",
+      "date": "2026-12-28",
+      "note": "The reviewer can start the project to look at it and run its tests, checks whether what a page shows is really true, and finds pages of a server that another chat started. Commands with quotes and spaces work on Windows."
     }
   ]
 }

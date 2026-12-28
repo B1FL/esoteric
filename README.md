@@ -30,7 +30,7 @@ To remove it, delete the folder. Nothing else on your PC is changed.
 |---|---|
 | **Chat** | Talk to local models with thinking, tools and long chats. Works from your phone too, at home or away. |
 | **Connections** | Let the AI use sites you sign in to, like YouTube. Each account can be off, look only, or ask before every change. |
-| **Esoteric Code** | Describe an app, website or script and your local AI builds it in a folder you choose. Plan, build and review modes, live preview, and it tests its own work. |
+| **Esoteric Code** | Describe an app, website or script and your local AI builds it in a folder you choose. Plan, build and review modes, live preview, and it tests its own work: it opens the page or the Windows program, clicks through it and looks at the result. It can also draw the pictures a project needs. |
 | **Click to change** | Click something in the preview and say what should be different. |
 | **Fix this** | One button that looks at what went wrong and repairs it. |
 | **Save points** | Go back to how a coding project was before any request. |
