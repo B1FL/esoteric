@@ -30,6 +30,13 @@ To remove it, delete the folder. Nothing else on your PC is changed.
 |---|---|
 | **Chat** | Talk to local models with thinking, tools and long chats. Works from your phone too, at home or away. |
 | **Connections** | Let the AI use sites you sign in to, like YouTube. Each account can be off, look only, or ask before every change. |
+| **Esoteric Code** | Describe an app, website or script and your local AI builds it in a folder you choose. Plan, build and review modes, live preview, and it tests its own work. |
+| **Click to change** | Click something in the preview and say what should be different. |
+| **Fix this** | One button that looks at what went wrong and repairs it. |
+| **Save points** | Go back to how a coding project was before any request. |
+| **You decide how much it asks** | Ask first, Auto-allow, or Full auto. |
+| **Languages** | See which programming languages your PC has, and install or update them with one click. |
+| **Project memory** | The AI keeps short notes for each project, so new chats already know how it runs and what you prefer. |
 | **Live preview** | When the AI writes a web page, chart or document, it opens beside the chat and updates as you ask for changes. |
 | **Versions** | Try a question a different way without losing the first answer. |
 | **Temporary chat** | A chat that is never saved, with memory off. |
@@ -41,7 +48,7 @@ To remove it, delete the folder. Nothing else on your PC is changed.
 | **Auto-tune** | Tests your PC and saves speed presets (fastest, balanced, huge context). A separate tuner finds the best settings for Mixture-of-Experts models. |
 | **Images and video** | Draw pictures and make short videos with local models, and upscale them. |
 | **Your files** | Share folders of PDFs, Word, Excel and notes. The AI searches and cites them. Nothing leaves your PC. |
-| **Agents and tools** | Saved jobs for the AI, web search, memory and more. Works with OpenCode for coding. |
+| **Agents and tools** | Saved jobs for the AI, web search, memory and more. Also works with OpenCode if you use it. |
 | **Statistics** | Hours run, power used, tasks done and average speed per model. |
 | **Backups** | Save, restore and roll back your whole setup. |
 | **Privacy (Tor)** | Optionally send web search and page reading through Tor. |
