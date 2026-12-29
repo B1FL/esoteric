@@ -29,8 +29,10 @@ To remove it, delete the folder. Nothing else on your PC is changed.
 | | |
 |---|---|
 | **Chat** | Talk to local models with thinking, tools and long chats. Works from your phone too, at home or away. |
+| **Photos and videos** | Attach a picture or video and the AI can look at it, or use the file itself, like uploading it to a website for you. |
 | **Connections** | Let the AI use sites you sign in to, like YouTube. Each account can be off, look only, or ask before every change. |
 | **Esoteric Code** | Describe an app, website or script and your local AI builds it in a folder you choose. Plan, build and review modes, live preview, and it tests its own work: it opens the page or the Windows program, clicks through it and looks at the result. It can also draw the pictures a project needs. |
+| **Always-on agent** | Give the AI a goal and it keeps working on it in rounds, keeps track of its numbers, and steps aside when you want to chat. |
 | **Click to change** | Click something in the preview and say what should be different. |
 | **Fix this** | One button that looks at what went wrong and repairs it. |
 | **Save points** | Go back to how a coding project was before any request. |
@@ -44,12 +46,14 @@ To remove it, delete the folder. Nothing else on your PC is changed.
 | **Scheduled jobs** | Have the AI do something at a set time, like a news summary every morning, and tell you when it is done. |
 | **Activity log** | See everything the AI opened, changed, sent or ran, and undo file edits, moves and memories one by one. |
 | **Phone approvals** | Get an encrypted alert when the AI needs your OK or finishes a long job, and answer from your phone. |
+| **Follow along on your phone** | See which chats and coding jobs are working right now and open one to watch it live. |
 | **Find models** | Search Hugging Face and download models with pause, resume and a disk-space check. |
 | **Auto-tune** | Tests your PC and saves speed presets (fastest, balanced, huge context). A separate tuner finds the best settings for Mixture-of-Experts models. |
 | **Images and video** | Draw pictures and make short videos with local models, and upscale them. |
 | **Your files** | Share folders of PDFs, Word, Excel and notes. The AI searches and cites them. Nothing leaves your PC. |
 | **Agents and tools** | Saved jobs for the AI, web search, memory and more. Also works with OpenCode if you use it. |
 | **Statistics** | Hours run, power used, tasks done and average speed per model. |
+| **Themes** | 18 looks, most with their own moving scene: flames, smoke, falling code, deep water and more. |
 | **Backups** | Save, restore and roll back your whole setup. |
 | **Privacy (Tor)** | Optionally send web search and page reading through Tor. |
 

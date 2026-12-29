@@ -1,69 +1,69 @@
 {
-  "version": "3.74",
-  "date": "2026-12-28",
-  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.74.zip",
-  "sha256": "7ffc2966b2b1ceaa71f32c352ff75636983c9b47ea8a5d05fefce6ec570c9a53",
-  "size": 1274526,
+  "version": "3.97",
+  "date": "2026-12-29",
+  "zip": "https://github.com/B1FL/esoteric/raw/main/downloads/Esoteric-v3.97.zip",
+  "sha256": "22d76ffd80fac9c64ca6f3279386e4add3714943c7ad499a870b747b4ba20010",
+  "size": 2072937,
   "history": [
     {
-      "v": "3.74",
-      "date": "2026-12-28",
-      "note": "After a check of a page or program, Code compares the picture with every point you asked for, so it no longer reports something as done that the picture does not show."
+      "v": "3.97",
+      "date": "2026-12-29",
+      "note": "Browser: menus that a website drew itself are now shown to the AI as a dropdown it can choose from, instead of a nameless box. Long addresses of other open tabs no longer crowd out the page."
     },
     {
-      "v": "3.73",
-      "date": "2026-12-28",
-      "note": "The reviewer may also build the project and filter the output of its tests, gets more room to think, and writes its report before its memory is full."
+      "v": "3.96",
+      "date": "2026-12-29",
+      "note": "Every theme has its own scene now: real flames for Fireside, smoke that drifts and curls for Shadow, glowing coals for Ember, light and bubbles for Deep Ocean, falling code for Matrix and more. The glass stays. Moving backgrounds can be switched off in Themes."
     },
     {
-      "v": "3.72",
-      "date": "2026-12-28",
-      "note": "The coding AI is told that a test build can be much slower than the finished program, so it does not hunt a bug that is not there."
+      "v": "3.95",
+      "date": "2026-12-29",
+      "note": "Your chats go first: when you send a message while coding jobs, the always-on agent or scheduled jobs are working, they step aside and go on right after your answer."
     },
     {
-      "v": "3.71",
-      "date": "2026-12-28",
-      "note": "Project notes that are a little too long are shortened instead of refused."
+      "v": "3.94",
+      "date": "2026-12-29",
+      "note": "Making a picture or video no longer stops your other work: chats, coding jobs and the always-on agent wait while the model is switched off for it and then go on by themselves. The same goes for a scheduled job that uses another model."
     },
     {
-      "v": "3.70",
-      "date": "2026-12-28",
-      "note": "The coding AI no longer gets stuck on a test for a small thing, and is told when its own command cut a build short."
+      "v": "3.93",
+      "date": "2026-12-29",
+      "note": "Web pages, files and e-mails can no longer pretend to be you: hidden control marks in them are now plain text for every model. When the model crashes, chats, coding jobs and the always-on agent wait until it is back and go on by themselves. Big videos are sent in pieces: after a lost connection or a locked phone they go on where they were. Short clips are watched properly too, with up to 6 pictures instead of one."
     },
     {
-      "v": "3.69",
-      "date": "2026-12-28",
-      "note": "The coding AI can no longer think for minutes before it does something: after a while it is told to decide and go on."
+      "v": "3.92",
+      "date": "2026-12-29",
+      "note": "Chat: the AI can use the pictures and videos you attach, not only look at them, for example upload one to a website. A video can be watched, written down, or just used. This works from the phone too, and with models that cannot see."
     },
     {
-      "v": "3.68",
+      "v": "3.91",
       "date": "2026-12-28",
-      "note": "The coding AI is told when the program it wants to test is older than its last change, so it never tests an old version."
+      "note": "The always-on agent starts the model again for its next round when Auto-stop switched it off while the agent slept."
     },
     {
-      "v": "3.67",
+      "v": "3.90",
       "date": "2026-12-28",
-      "note": "When a check shows that something does not work, the coding AI now looks for the fault in its own code first, instead of blaming the check. Dragging in tested programs works at a human speed."
+      "note": "Tidier windows: Close always stays in view, number fields, headings and lists look the same everywhere, bars follow the theme, and the Always-on agent window is easier to read."
     },
     {
-      "v": "3.66",
+      "v": "3.89",
       "date": "2026-12-28",
-      "note": "The coding AI can drag and use the mouse wheel in programs it tests, clicks also work in programs that draw themselves, and controls without a name are reported. Successful commands with filtered output no longer count as failed."
+      "note": "Fewer needless questions in Auto-allow (clearing its own helper folder or a temporary variable). The always-on agent keeps its sleeping time when Esoteric restarts."
     },
     {
-      "v": "3.65",
+      "v": "3.88",
       "date": "2026-12-28",
-      "note": "Plan and Review may ask which tools and versions are installed on your PC, like rustc --version."
+      "note": "Code: the AI can look back at what was said earlier, also in long or imported chats, and read files as they were at a save point. Scripts it writes can no longer open the places where programs keep passwords."
     },
     {
-      "v": "3.64",
+      "v": "3.87",
       "date": "2026-12-28",
-      "note": "Project memory drops notes that are no longer true, like a problem that has been fixed. Chats of one project know which servers of the project are already running and can restart them."
+      "note": "Code: the page check can look at any phone or tablet width. In Auto-allow, helper files in the temp folder need no question any more."
     },
     {
-      "v": "3.63",
+      "v": "3.86",
       "date": "2026-12-28",
-      "note": "The reviewer can start the project to look at it and run its tests, checks whether what a page shows is really true, and finds pages of a server that another chat started. Commands with quotes and spaces work on Windows."
+      "note": "Always-on agent: it knows how to work on web pages, sees its screenshots, keeps track of its numbers over time (with a small chart in its window), and you can watch it live on the phone. All AIs: menus that a page draws itself can now be chosen from in one step."
     }
   ]
 }
